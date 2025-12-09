@@ -1,0 +1,192 @@
+/* ===================================================== */
+
+
+/* CORE UI STYLES (Minimalist, Temple Run Style) */
+
+
+/* ===================================================== */
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    color: #ffffff;
+}
+
+
+/* ================== HUD: TOP LEFT (SCORE) ================== */
+
+#score-container {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    padding: 8px 15px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    text-align: left;
+    line-height: 1.2;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.score-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #cccccc;
+    display: block;
+}
+
+.score-value {
+    font-size: 32px;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    display: block;
+}
+
+
+/* ================== HUD: TOP RIGHT (COINS) ================== */
+
+#coins-container {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    padding: 8px 15px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    text-align: right;
+    line-height: 1.2;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+}
+
+.coin-icon {
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.coin-count {
+    font-size: 32px;
+    font-weight: 900;
+    color: #facc15;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+
+/* ================== POWER-UP BARS ================== */
+
+#power-up-bars {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.power-up-bar {
+    width: 150px;
+    height: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.power-up-bar .label {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    font-weight: 800;
+    color: white;
+    text-shadow: 0 0 3px black;
+    z-index: 2;
+}
+
+.bar-fill {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: width 0.1s linear;
+    z-index: 1;
+}
+
+.magnet-bar .bar-fill {
+    background: linear-gradient(to right, #6d28d9, #9333ea);
+}
+
+.multiplier-bar .bar-fill {
+    background: linear-gradient(to right, #dc2626, #f97316);
+}
+
+
+/* ================== GAME OVER CARD ================== */
+
+#gameOver {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+#gameOver .card {
+    background: #1f2937;
+    color: #e5e7eb;
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    border: 4px solid #facc15;
+}
+
+#gameOver .title {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 25px;
+    color: #ef4444;
+    text-shadow: 2px 2px 0px #7f1d1d;
+}
+
+#gameOver .score,
+#gameOver .best {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+#gameOver .restart-btn {
+    margin-top: 30px;
+    padding: 15px 40px;
+    font-size: 22px;
+    cursor: pointer;
+    background-color: #facc15;
+    color: #1f2937;
+    border: none;
+    border-radius: 8px;
+    font-weight: 800;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#gameOver .restart-btn:hover {
+    background-color: #f59e0b;
+    transform: translateY(-2px);
+}
+
+#gameOver .hint {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #9ca3af;
+}
